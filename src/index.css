@@ -1,0 +1,97 @@
+/* Layout */
+.container {
+  display: flex;
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background-color: black;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.app-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 20px 0 10px;
+}
+
+.episode-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.episode-item {
+  font-size: 1rem;
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.episode-item:hover {
+  background-color: #222;
+}
+
+.episode-item.active {
+  background-color: #444;
+}
+
+/* Details Panel */
+.details {
+  flex: 1;
+  padding: 30px;
+  background-color: black;
+}
+
+.placeholder {
+  color: #aaa;
+  font-size: 1.1rem;
+}
+
+.episode-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.episode-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.episode-description {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+/* Watch Button */
+.watch-btn {
+  background-color: white;
+  color: black;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.watch-btn:hover {
+  background-color: #ddd;
+}
